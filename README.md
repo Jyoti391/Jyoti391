@@ -2,7 +2,7 @@
 
 I'm a final-year B.Sc. student in Computer Science & Engineering at **Jahangirnagar University**, Bangladesh. I build LLM-powered applications with Python, Kotlin, TypeScript and the Gemini API, and I research NLP for low-resource languages and skeleton-based gait recognition.
 
-**Open to internships** in software engineering and AI. Reach me by [email](mailto:20220654997jyoti2@juniv.edu) or on [LinkedIn](https://www.linkedin.com/in/jyoti-pal-898324341/).
+**Open to internships** in software engineering and AI. Reach me by [email](mailto:20220654997jyoti2@juniv.edu) or on [LinkedIn](https://www.linkedin.com/in/jyoti-pal-898324341/), or download my **[resume (PDF)](assets/resume/Jyoti_Pal_Resume.pdf)**.
 
 ## Projects
 
