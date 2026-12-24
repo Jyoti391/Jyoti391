@@ -1,4 +1,4 @@
-<img alt="Jyoti Pal, Software and AI Engineering, CSE at Jahangirnagar University. A walking skeleton figure steps across Bangla words split into tokens." src="./assets/header.png" width="100%" />
+<img alt="Jyoti Pal, Software and AI Engineering, CSE at Jahangirnagar University. LLM apps, low-resource NLP and gait recognition." src="./assets/github-banner.png" width="100%" />
 
 I'm a final-year B.Sc. student in Computer Science & Engineering at **Jahangirnagar University**, Bangladesh. I build LLM-powered applications with Python, Kotlin, TypeScript and the Gemini API, and I research NLP for low-resource languages and skeleton-based gait recognition.
 
